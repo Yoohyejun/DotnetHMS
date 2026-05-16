@@ -1,0 +1,28 @@
+C:\Users\gpwns\source\repos\DOTNET Hospital Management System\DOTNET Hospital Management System\obj\Debug\net8.0\DOTNET Hospital Management System.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gpwns\source\repos\DOTNET Hospital Management System\DOTNET Hospital Management System\obj\Debug\net8.0\DOTNET Hospital Management System.AssemblyInfoInputs.cache
+C:\Users\gpwns\source\repos\DOTNET Hospital Management System\DOTNET Hospital Management System\obj\Debug\net8.0\DOTNET Hospital Management System.AssemblyInfo.cs
+C:\Users\gpwns\source\repos\DOTNET Hospital Management System\DOTNET Hospital Management System\obj\Debug\net8.0\DOTNET Hospital Management System.csproj.CoreCompileInputs.cache
+C:\Users\gpwns\source\repos\DOTNET Hospital Management System\DOTNET Hospital Management System\bin\Debug\net8.0\DOTNET Hospital Management System.exe
+C:\Users\gpwns\source\repos\DOTNET Hospital Management System\DOTNET Hospital Management System\bin\Debug\net8.0\DOTNET Hospital Management System.deps.json
+C:\Users\gpwns\source\repos\DOTNET Hospital Management System\DOTNET Hospital Management System\bin\Debug\net8.0\DOTNET Hospital Management System.runtimeconfig.json
+C:\Users\gpwns\source\repos\DOTNET Hospital Management System\DOTNET Hospital Management System\bin\Debug\net8.0\DOTNET Hospital Management System.dll
+C:\Users\gpwns\source\repos\DOTNET Hospital Management System\DOTNET Hospital Management System\bin\Debug\net8.0\DOTNET Hospital Management System.pdb
+C:\Users\gpwns\source\repos\DOTNET Hospital Management System\DOTNET Hospital Management System\obj\Debug\net8.0\DOTNET Hospital Management System.dll
+C:\Users\gpwns\source\repos\DOTNET Hospital Management System\DOTNET Hospital Management System\obj\Debug\net8.0\refint\DOTNET Hospital Management System.dll
+C:\Users\gpwns\source\repos\DOTNET Hospital Management System\DOTNET Hospital Management System\obj\Debug\net8.0\DOTNET Hospital Management System.pdb
+C:\Users\gpwns\source\repos\DOTNET Hospital Management System\DOTNET Hospital Management System\obj\Debug\net8.0\DOTNET Hospital Management System.genruntimeconfig.cache
+C:\Users\gpwns\source\repos\DOTNET Hospital Management System\DOTNET Hospital Management System\obj\Debug\net8.0\ref\DOTNET Hospital Management System.dll
+C:\Users\gpwns\Desktop\Application Development with .NET\25175252 Hyejun Yoo Assignment 1\DOTNET Hospital Management System\bin\Debug\net8.0\DOTNET Hospital Management System.exe
+C:\Users\gpwns\Desktop\Application Development with .NET\25175252 Hyejun Yoo Assignment 1\DOTNET Hospital Management System\bin\Debug\net8.0\DOTNET Hospital Management System.deps.json
+C:\Users\gpwns\Desktop\Application Development with .NET\25175252 Hyejun Yoo Assignment 1\DOTNET Hospital Management System\bin\Debug\net8.0\DOTNET Hospital Management System.runtimeconfig.json
+C:\Users\gpwns\Desktop\Application Development with .NET\25175252 Hyejun Yoo Assignment 1\DOTNET Hospital Management System\bin\Debug\net8.0\DOTNET Hospital Management System.dll
+C:\Users\gpwns\Desktop\Application Development with .NET\25175252 Hyejun Yoo Assignment 1\DOTNET Hospital Management System\bin\Debug\net8.0\DOTNET Hospital Management System.pdb
+C:\Users\gpwns\Desktop\Application Development with .NET\25175252 Hyejun Yoo Assignment 1\DOTNET Hospital Management System\obj\Debug\net8.0\DOTNET Hospital Management System.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gpwns\Desktop\Application Development with .NET\25175252 Hyejun Yoo Assignment 1\DOTNET Hospital Management System\obj\Debug\net8.0\DOTNET Hospital Management System.AssemblyInfoInputs.cache
+C:\Users\gpwns\Desktop\Application Development with .NET\25175252 Hyejun Yoo Assignment 1\DOTNET Hospital Management System\obj\Debug\net8.0\DOTNET Hospital Management System.AssemblyInfo.cs
+C:\Users\gpwns\Desktop\Application Development with .NET\25175252 Hyejun Yoo Assignment 1\DOTNET Hospital Management System\obj\Debug\net8.0\DOTNET Hospital Management System.csproj.CoreCompileInputs.cache
+C:\Users\gpwns\Desktop\Application Development with .NET\25175252 Hyejun Yoo Assignment 1\DOTNET Hospital Management System\obj\Debug\net8.0\DOTNET Hospital Management System.dll
+C:\Users\gpwns\Desktop\Application Development with .NET\25175252 Hyejun Yoo Assignment 1\DOTNET Hospital Management System\obj\Debug\net8.0\refint\DOTNET Hospital Management System.dll
+C:\Users\gpwns\Desktop\Application Development with .NET\25175252 Hyejun Yoo Assignment 1\DOTNET Hospital Management System\obj\Debug\net8.0\DOTNET Hospital Management System.pdb
+C:\Users\gpwns\Desktop\Application Development with .NET\25175252 Hyejun Yoo Assignment 1\DOTNET Hospital Management System\obj\Debug\net8.0\DOTNET Hospital Management System.genruntimeconfig.cache
+C:\Users\gpwns\Desktop\Application Development with .NET\25175252 Hyejun Yoo Assignment 1\DOTNET Hospital Management System\obj\Debug\net8.0\ref\DOTNET Hospital Management System.dll

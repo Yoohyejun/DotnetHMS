@@ -1,0 +1,2 @@
+1000001|Amy|Patientson|amy@gmail.com|pass1|0400000000|10|Pitt St|Sydney|NSW|2000001
+1000002|John|Patientson|john@gmail.com|pass2|0400111222|20|Elizabeth St|Sydney|NSW|
